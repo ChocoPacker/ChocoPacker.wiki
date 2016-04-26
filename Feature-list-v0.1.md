@@ -13,3 +13,4 @@
     - Publish package sources/do not publish package sources (depending on this setting package sources like powershell scripts, nuspec file will be published to results folder)
     - Publish location (location were package will be published as nuget or nuget + sources or sources only)
 3. Finish step (used only to notify user in case of success or exceptions)
+4. Basic MSI installer
