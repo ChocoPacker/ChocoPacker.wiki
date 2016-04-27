@@ -33,6 +33,8 @@ BLOCK "VarFileInfo"
 }
 ```
 
+Burn itself is MSZip archive. When we extract it and scan contents we may find "BootstrapperApplication".
+
 Burn manifest example:
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
