@@ -4,6 +4,8 @@ Installers have next things:
 2. Some installers can be extracted with 7z (for example burn contains lots of XML which could help to detect product)
 3. Product info can be extracted from Version Info resources.
 
+.Net Core has ported VersionInfo: https://dotnet.myget.org/feed/dotnet-core/package/nuget/System.Diagnostics.FileVersionInfo
+
 InnoSetup resource example:
 ```
 1 VERSIONINFO
